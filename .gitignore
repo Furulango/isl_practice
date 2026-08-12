@@ -1,7 +1,7 @@
 # Archivos de entorno y configuración sensible
 .env
 .env.*
-.instructions.md
+instructions.md
 
 # Datasets locales y carpetas temporales
 datasets/
