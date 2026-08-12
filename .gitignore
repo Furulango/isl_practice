@@ -1,0 +1,9 @@
+# Archivos de entorno y configuración sensible
+.env
+.env.*
+.instructions.md
+
+# Datasets locales y carpetas temporales
+datasets/
+__pycache__/
+.ipynb_checkpoints/
